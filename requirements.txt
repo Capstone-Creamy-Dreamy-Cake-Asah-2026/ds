@@ -1,6 +1,5 @@
-﻿dash
+dash
 pandas
 plotly
 requests
 python-dotenv
-gunicorn
