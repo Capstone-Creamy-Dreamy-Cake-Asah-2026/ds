@@ -1,0 +1,242 @@
+customer_id,segmen,jenis_trigger,tanggal_trigger,template_pesan
+CUST-0011,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0011,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0011,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0018,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Korean Cake favoritmu lagi!
+CUST-0018,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0018,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0018,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0025,Baru/sekali beli,ulang_tahun,2026-12-09,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0027,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0029,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0029,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0029,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0034,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0034,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0034,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0035,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0036,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0037,Potensial,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Korean Cake favoritmu lagi!
+CUST-0037,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0037,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0037,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0044,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0044,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0044,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0050,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0050,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0050,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0051,At-risk,ulang_tahun,2026-12-06,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0052,Loyal,momen_tahun_lalu,2026-12-07,Tahun lalu kamu pesan Bento Cake untuk ulang tahun. Mau bikin momen itu lagi? Pesan sekarang!
+CUST-0052,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0052,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0052,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0053,Baru/sekali beli,ulang_tahun,2026-12-11,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0057,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0057,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0057,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0059,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0059,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0059,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0059,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0062,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0062,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0062,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0065,Baru/sekali beli,ulang_tahun,2026-12-06,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0068,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0068,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0068,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0069,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0069,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0069,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0069,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0070,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0070,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0070,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0071,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0071,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0071,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0072,Potensial,momen_tahun_lalu,2026-12-06,Tahun lalu kamu pesan Korean Cake untuk ulang tahun. Mau bikin momen itu lagi? Pesan sekarang!
+CUST-0072,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0072,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0072,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0075,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0075,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0075,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0082,At-risk,ulang_tahun,2026-12-10,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0084,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0084,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0084,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0084,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0085,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0085,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0085,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0086,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0086,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0086,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0088,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0089,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0089,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0089,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0091,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0091,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0091,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0093,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0093,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0093,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0098,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0108,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0108,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0108,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0109,Potensial,momen_tahun_lalu,2026-12-06,Tahun lalu kamu pesan Bento Cake untuk ulang tahun. Mau bikin momen itu lagi? Pesan sekarang!
+CUST-0109,Potensial,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0109,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0109,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0109,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0115,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0120,Baru/sekali beli,ulang_tahun,2026-12-06,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0124,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0126,Potensial,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0126,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0126,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0126,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0128,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0129,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0129,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0129,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0131,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0131,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0131,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0136,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Korean Cake favoritmu lagi!
+CUST-0136,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0136,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0136,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0141,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0141,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0141,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0142,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0142,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0142,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0146,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0146,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0146,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0147,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0147,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0147,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0149,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0149,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0149,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0153,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0155,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0155,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0155,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0161,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0163,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0164,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0164,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0164,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0170,At-risk,ulang_tahun,2026-12-06,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0173,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0189,Baru/sekali beli,ulang_tahun,2026-12-06,Hai Kak! Ulang tahunmu sebentar lagi. Mau pesan kue spesial? Cek katalog kami.
+CUST-0190,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0190,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0190,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0192,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0192,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0192,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0195,Potensial,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0195,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0195,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0195,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0196,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0196,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0196,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0200,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0204,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0204,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0204,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0205,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0207,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0207,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0207,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0209,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0209,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0209,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0213,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0217,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0218,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0218,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0218,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0222,Potensial,momen_tahun_lalu,2026-12-06,Tahun lalu kamu pesan Korean Cake untuk ulang tahun. Mau bikin momen itu lagi? Pesan sekarang!
+CUST-0222,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0222,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0222,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0225,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0225,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0225,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0227,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0230,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0230,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0230,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0232,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0232,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0232,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0237,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0237,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0237,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0239,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0239,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0239,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0243,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0243,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0243,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0249,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0258,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0258,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0258,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0259,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Bento Cake favoritmu lagi!
+CUST-0259,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0259,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0259,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0261,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0261,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0261,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0264,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0264,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0264,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0266,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0268,Loyal,siklus_beli,2026-12-06,Sudah lama sejak pesanan terakhirmu. Yuk pesan Korean Cake favoritmu lagi!
+CUST-0268,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0268,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0268,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0272,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0273,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0273,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0273,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0277,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0281,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0283,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0284,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0284,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0284,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0287,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0287,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0287,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0288,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0290,Loyal,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0290,Loyal,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0290,Loyal,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0309,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0310,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0310,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0310,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0312,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0312,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0312,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0314,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0315,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0316,Potensial,promo_musiman,2026-12-08,Persiapan Hari Ibu 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0316,Potensial,promo_musiman,2026-12-11,Persiapan Natal 2026! Pesan lebih awal supaya slot kamu aman.
+CUST-0316,Potensial,promo_musiman,2026-12-18,Persiapan Tahun Baru 2027! Pesan lebih awal supaya slot kamu aman.
+CUST-0317,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?
+CUST-0319,At-risk,winback,2026-12-06,Kami kangen! Ada desain baru yang mungkin kamu suka. Mampir lagi ke Creamy Dreamy Cake?

@@ -1,0 +1,289 @@
+customer_id,recency,frequency,monetary,avg_order,last_order,median_gap_days,fav_produk,fav_acara,cluster,segmen
+CUST-0001,799,1,250000.0,250000.0,2024-09-28,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0002,406,1,265000.0,265000.0,2025-10-26,,Korean Cake,anniversary,0,Baru/sekali beli
+CUST-0003,327,1,270000.0,270000.0,2026-01-13,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0005,503,6,725000.0,120833.33333333333,2025-07-21,80.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0007,937,1,125000.0,125000.0,2024-05-13,,Cupcake,lainnya,0,Baru/sekali beli
+CUST-0008,536,1,70000.0,70000.0,2025-06-18,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0009,612,6,525000.0,87500.0,2025-04-03,51.0,Bento Cake,anniversary,1,At-risk
+CUST-0010,564,3,650000.0,216666.66666666666,2025-05-21,196.5,Custom Cake,hadiah,1,At-risk
+CUST-0011,172,2,230000.0,115000.0,2026-06-17,189.0,Bento Cake,hari ibu,2,Potensial
+CUST-0012,782,1,160000.0,160000.0,2024-10-15,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0013,467,1,90000.0,90000.0,2025-08-26,,Bento Cake,hadiah,0,Baru/sekali beli
+CUST-0014,447,1,65000.0,65000.0,2025-09-15,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0015,1016,1,195000.0,195000.0,2024-02-24,,Combo,ulang tahun,0,Baru/sekali beli
+CUST-0016,915,1,140000.0,140000.0,2024-06-04,,Combo,hadiah,0,Baru/sekali beli
+CUST-0017,356,1,60000.0,60000.0,2025-12-15,,Bento Cake,hari ibu,0,Baru/sekali beli
+CUST-0018,111,6,980000.0,163333.33333333334,2026-08-17,84.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0019,961,1,130000.0,130000.0,2024-04-19,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0020,178,1,175000.0,175000.0,2026-06-11,,Cupcake,lainnya,0,Baru/sekali beli
+CUST-0021,832,1,75000.0,75000.0,2024-08-26,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0022,449,3,535000.0,178333.33333333334,2025-09-13,309.0,Bento Cake,engagement,1,At-risk
+CUST-0024,889,2,145000.0,72500.0,2024-06-30,167.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0025,572,1,200000.0,200000.0,2025-05-13,,Boucake,hadiah,0,Baru/sekali beli
+CUST-0026,177,1,300000.0,300000.0,2026-06-12,,Custom Cake,ulang tahun,0,Baru/sekali beli
+CUST-0027,301,2,395000.0,197500.0,2026-02-08,249.0,Cheesecake,ulang tahun,1,At-risk
+CUST-0028,220,8,1735000.0,216875.0,2026-04-30,40.0,Bento Cake,ulang tahun,3,At-risk
+CUST-0029,89,6,1165000.0,194166.66666666666,2026-09-08,122.0,Korean Cake,hari ibu,3,Loyal
+CUST-0030,956,1,405000.0,405000.0,2024-04-24,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0031,555,1,85000.0,85000.0,2025-05-30,,Bento Cake,lainnya,0,Baru/sekali beli
+CUST-0033,748,2,500000.0,250000.0,2024-11-18,228.0,Bento Cake,hadiah,1,At-risk
+CUST-0034,72,2,165000.0,82500.0,2026-09-25,201.0,Bento Cake,anniversary,2,Potensial
+CUST-0035,329,3,340000.0,113333.33333333333,2026-01-11,184.0,Cupcake,ulang tahun,1,At-risk
+CUST-0036,202,2,165000.0,82500.0,2026-05-18,181.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0037,134,12,2855000.0,237916.66666666666,2026-07-25,71.0,Korean Cake,ulang tahun,3,Potensial
+CUST-0038,511,1,35000.0,35000.0,2025-07-13,,Dimsum Mentai,ulang tahun,0,Baru/sekali beli
+CUST-0039,620,2,390000.0,195000.0,2025-03-26,286.0,Cupcake,lebaran,1,At-risk
+CUST-0040,825,1,430000.0,430000.0,2024-09-02,,Custom Cake,ulang tahun,0,Baru/sekali beli
+CUST-0041,14,3,680000.0,226666.66666666666,2026-11-22,203.5,Korean Cake,ulang tahun,2,Potensial
+CUST-0042,1025,1,300000.0,300000.0,2024-02-15,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0043,668,1,60000.0,60000.0,2025-02-06,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0044,57,3,490000.0,163333.33333333334,2026-10-10,239.0,Boucake,lainnya,2,Potensial
+CUST-0045,952,1,235000.0,235000.0,2024-04-28,,Double Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0047,277,3,950000.0,316666.6666666667,2026-03-04,242.0,Korean Cake,hadiah,1,At-risk
+CUST-0048,40,3,715000.0,238333.33333333334,2026-10-27,216.5,Korean Cake,ulang tahun,2,Potensial
+CUST-0049,191,1,210000.0,210000.0,2026-05-29,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0050,68,4,450000.0,112500.0,2026-09-29,84.0,Bento Cake,ulang tahun,2,Loyal
+CUST-0051,517,3,425000.0,141666.66666666666,2025-07-07,191.5,Bento Cake,hadiah,1,At-risk
+CUST-0052,88,9,1380000.0,153333.33333333334,2026-09-09,110.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0053,1024,1,315000.0,315000.0,2024-02-16,,Korean Cake,engagement,0,Baru/sekali beli
+CUST-0054,534,1,80000.0,80000.0,2025-06-20,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0055,930,1,60000.0,60000.0,2024-05-20,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0056,862,1,140000.0,140000.0,2024-07-27,,Combo,anniversary,0,Baru/sekali beli
+CUST-0057,59,2,685000.0,342500.0,2026-10-08,249.0,Korean Cake,ulang tahun,2,Potensial
+CUST-0058,275,1,125000.0,125000.0,2026-03-06,,Combo,lebaran,0,Baru/sekali beli
+CUST-0059,63,5,930000.0,186000.0,2026-10-04,60.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0060,452,5,1445000.0,289000.0,2025-09-10,74.0,2 Tier Cake,ulang tahun,1,At-risk
+CUST-0061,513,1,320000.0,320000.0,2025-07-11,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0062,144,3,475000.0,158333.33333333334,2026-07-15,188.5,Bento Cake,anniversary,2,Potensial
+CUST-0063,904,1,70000.0,70000.0,2024-06-15,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0064,572,1,65000.0,65000.0,2025-05-13,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0065,598,1,135000.0,135000.0,2025-04-17,,Cupcake,anniversary,0,Baru/sekali beli
+CUST-0066,714,1,65000.0,65000.0,2024-12-22,,Bento Cake,tahun baru,0,Baru/sekali beli
+CUST-0067,394,1,250000.0,250000.0,2025-11-07,,Korean Cake,hadiah,0,Baru/sekali beli
+CUST-0068,53,3,415000.0,138333.33333333334,2026-10-14,204.0,Bento Cake,anniversary,2,Potensial
+CUST-0069,110,7,885000.0,126428.57142857143,2026-08-18,82.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0070,115,2,720000.0,360000.0,2026-08-13,302.0,Korean Cake,ulang tahun,2,Potensial
+CUST-0071,148,2,525000.0,262500.0,2026-07-11,236.0,Double Bento Cake,lainnya,2,Potensial
+CUST-0072,125,3,1035000.0,345000.0,2026-08-03,217.5,Korean Cake,anniversary,2,Potensial
+CUST-0073,830,1,80000.0,80000.0,2024-08-28,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0074,243,2,660000.0,330000.0,2026-04-07,145.0,Korean Cake,ulang tahun,1,At-risk
+CUST-0075,40,8,1470000.0,183750.0,2026-10-27,45.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0076,185,1,65000.0,65000.0,2026-06-04,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0077,401,4,1065000.0,266250.0,2025-10-31,185.0,Bento Cake,hadiah,1,At-risk
+CUST-0078,693,1,290000.0,290000.0,2025-01-12,,Cheesecake,anniversary,0,Baru/sekali beli
+CUST-0079,239,1,60000.0,60000.0,2026-04-11,,Bento Cake,lainnya,0,Baru/sekali beli
+CUST-0080,607,1,70000.0,70000.0,2025-04-08,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0081,222,1,60000.0,60000.0,2026-04-28,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0082,415,4,1155000.0,288750.0,2025-10-17,232.0,Korean Cake,lainnya,1,At-risk
+CUST-0083,1039,1,85000.0,85000.0,2024-02-01,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0084,82,4,690000.0,172500.0,2026-09-15,61.0,Bento Cake,ulang tahun,2,Loyal
+CUST-0085,63,7,1000000.0,142857.14285714287,2026-10-04,115.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0086,35,7,1465000.0,209285.7142857143,2026-11-01,96.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0087,672,1,65000.0,65000.0,2025-02-02,,Bento Cake,valentine,0,Baru/sekali beli
+CUST-0088,210,3,665000.0,221666.66666666666,2026-05-10,246.5,Bento Cake,ulang tahun,1,At-risk
+CUST-0089,54,3,500000.0,166666.66666666666,2026-10-13,85.5,Bento Cake,anniversary,2,Potensial
+CUST-0090,978,1,110000.0,110000.0,2024-04-02,,Cupcake,lebaran,0,Baru/sekali beli
+CUST-0091,21,5,780000.0,156000.0,2026-11-15,81.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0092,270,1,80000.0,80000.0,2026-03-11,,Jar Cake,lebaran,0,Baru/sekali beli
+CUST-0093,22,4,670000.0,167500.0,2026-11-14,139.0,Bento Cake,ulang tahun,2,Loyal
+CUST-0094,427,2,770000.0,385000.0,2025-10-05,288.0,Custom Cake,natal,1,At-risk
+CUST-0095,756,2,140000.0,70000.0,2024-11-10,170.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0097,514,2,330000.0,165000.0,2025-07-10,135.0,Bento Cake,engagement,1,At-risk
+CUST-0098,398,4,520000.0,130000.0,2025-11-03,218.0,Bento Cake,engagement,1,At-risk
+CUST-0099,356,6,1035000.0,172500.0,2025-12-15,74.0,Korean Cake,engagement,1,At-risk
+CUST-0102,910,1,275000.0,275000.0,2024-06-09,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0103,135,1,65000.0,65000.0,2026-07-24,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0104,792,1,250000.0,250000.0,2024-10-05,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0105,243,1,395000.0,395000.0,2026-04-07,,Korean Cake,wisuda,0,Baru/sekali beli
+CUST-0106,297,1,110000.0,110000.0,2026-02-12,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0107,185,1,150000.0,150000.0,2026-06-04,,Cupcake,wisuda,0,Baru/sekali beli
+CUST-0108,97,2,245000.0,122500.0,2026-08-31,152.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0109,141,9,1160000.0,128888.88888888889,2026-07-18,92.0,Bento Cake,ulang tahun,3,Potensial
+CUST-0110,880,1,170000.0,170000.0,2024-07-09,,Combo,ulang tahun,0,Baru/sekali beli
+CUST-0111,490,2,385000.0,192500.0,2025-08-03,272.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0112,417,2,320000.0,160000.0,2025-10-15,231.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0113,273,1,70000.0,70000.0,2026-03-08,,Bento Cake,lebaran,0,Baru/sekali beli
+CUST-0115,298,2,225000.0,112500.0,2026-02-11,193.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0116,280,1,85000.0,85000.0,2026-03-01,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0117,489,1,85000.0,85000.0,2025-08-04,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0118,715,1,480000.0,480000.0,2024-12-21,,Korean Cake,natal,0,Baru/sekali beli
+CUST-0119,198,3,410000.0,136666.66666666666,2026-05-22,250.5,Bento Cake,hadiah,1,At-risk
+CUST-0120,605,1,120000.0,120000.0,2025-04-10,,Combo,ulang tahun,0,Baru/sekali beli
+CUST-0121,978,1,435000.0,435000.0,2024-04-02,,Korean Cake,lebaran,0,Baru/sekali beli
+CUST-0122,403,1,90000.0,90000.0,2025-10-29,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0123,45,6,585000.0,97500.0,2026-10-22,79.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0124,207,2,260000.0,130000.0,2026-05-13,205.0,Jar Cake,hadiah,2,At-risk
+CUST-0125,21,10,1680000.0,168000.0,2026-11-15,60.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0126,149,3,385000.0,128333.33333333333,2026-07-10,108.0,Bento Cake,lebaran,2,Potensial
+CUST-0127,24,2,445000.0,222500.0,2026-11-12,192.0,Bento Cake,hadiah,2,Potensial
+CUST-0128,233,5,815000.0,163000.0,2026-04-17,72.5,Bento Cake,ulang tahun,1,At-risk
+CUST-0129,94,6,1025000.0,170833.33333333334,2026-09-03,115.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0130,975,1,85000.0,85000.0,2024-04-05,,Bento Cake,lebaran,0,Baru/sekali beli
+CUST-0131,64,3,600000.0,200000.0,2026-10-03,144.5,Bento Cake,ulang tahun,2,Potensial
+CUST-0133,441,1,280000.0,280000.0,2025-09-21,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0134,66,2,395000.0,197500.0,2026-10-01,206.0,Cupcake,lebaran,2,Potensial
+CUST-0136,104,4,840000.0,210000.0,2026-08-24,77.0,Korean Cake,ulang tahun,2,Loyal
+CUST-0138,414,3,440000.0,146666.66666666666,2025-10-18,283.5,Bento Cake,lebaran,1,At-risk
+CUST-0139,1068,1,70000.0,70000.0,2024-01-03,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0140,607,6,895000.0,149166.66666666666,2025-04-08,56.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0141,173,3,495000.0,165000.0,2026-06-16,247.0,Bento Cake,engagement,1,Potensial
+CUST-0142,107,2,505000.0,252500.0,2026-08-21,294.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0144,1044,1,200000.0,200000.0,2024-01-27,,Cheesecake,valentine,0,Baru/sekali beli
+CUST-0145,396,3,680000.0,226666.66666666666,2025-11-05,242.5,Bento Cake,ulang tahun,1,At-risk
+CUST-0146,17,2,300000.0,150000.0,2026-11-19,172.0,Bento Cake,hadiah,2,Potensial
+CUST-0147,49,2,350000.0,175000.0,2026-10-18,132.0,Bento Cake,engagement,2,Potensial
+CUST-0148,719,1,460000.0,460000.0,2024-12-17,,Korean Cake,hari ibu,0,Baru/sekali beli
+CUST-0149,113,2,385000.0,192500.0,2026-08-15,233.0,Bento Cake,tahun baru,2,Potensial
+CUST-0150,50,6,1135000.0,189166.66666666666,2026-10-17,78.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0151,232,1,325000.0,325000.0,2026-04-18,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0153,195,4,545000.0,136250.0,2026-05-25,106.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0154,715,1,175000.0,175000.0,2024-12-21,,Cupcake,tahun baru,0,Baru/sekali beli
+CUST-0155,35,7,1080000.0,154285.7142857143,2026-11-01,78.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0156,783,1,75000.0,75000.0,2024-10-14,,Bento Cake,wisuda,0,Baru/sekali beli
+CUST-0157,493,2,475000.0,237500.0,2025-07-31,264.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0159,556,1,75000.0,75000.0,2025-05-29,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0160,548,1,250000.0,250000.0,2025-06-06,,Korean Cake,anniversary,0,Baru/sekali beli
+CUST-0161,306,9,1690000.0,187777.77777777778,2026-02-03,56.0,Cupcake,ulang tahun,3,At-risk
+CUST-0163,300,4,295000.0,73750.0,2026-02-09,232.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0164,12,8,1375000.0,171875.0,2026-11-24,73.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0165,552,1,170000.0,170000.0,2025-06-02,,Combo,engagement,0,Baru/sekali beli
+CUST-0166,100,2,705000.0,352500.0,2026-08-28,129.0,Korean Cake,ulang tahun,2,Potensial
+CUST-0167,617,1,415000.0,415000.0,2025-03-29,,Custom Cake,ulang tahun,0,Baru/sekali beli
+CUST-0168,650,1,320000.0,320000.0,2025-02-24,,Korean Cake,hadiah,0,Baru/sekali beli
+CUST-0169,670,2,265000.0,132500.0,2025-02-04,340.0,Bento Cake,anniversary,0,At-risk
+CUST-0170,703,3,440000.0,146666.66666666666,2025-01-02,95.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0171,462,3,605000.0,201666.66666666666,2025-08-31,152.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0172,718,1,220000.0,220000.0,2024-12-18,,Cheesecake,hari ibu,0,Baru/sekali beli
+CUST-0173,198,3,565000.0,188333.33333333334,2026-05-22,267.5,Bento Cake,hadiah,1,At-risk
+CUST-0175,40,5,715000.0,143000.0,2026-10-27,83.0,Bento Cake,anniversary,3,Loyal
+CUST-0176,491,7,745000.0,106428.57142857143,2025-08-02,55.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0177,198,3,815000.0,271666.6666666667,2026-05-22,286.5,Bento Cake,ulang tahun,1,At-risk
+CUST-0178,924,1,85000.0,85000.0,2024-05-26,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0180,454,1,80000.0,80000.0,2025-09-08,,Bento Cake,anniversary,0,Baru/sekali beli
+CUST-0181,950,2,455000.0,227500.0,2024-04-30,78.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0183,1049,1,65000.0,65000.0,2024-01-22,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0184,211,1,175000.0,175000.0,2026-05-09,,Double Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0186,851,1,60000.0,60000.0,2024-08-07,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0187,650,2,485000.0,242500.0,2025-02-24,242.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0188,131,9,1050000.0,116666.66666666667,2026-07-28,106.0,Bento Cake,ulang tahun,3,Potensial
+CUST-0189,624,1,170000.0,170000.0,2025-03-22,,Cupcake,lebaran,0,Baru/sekali beli
+CUST-0190,78,2,250000.0,125000.0,2026-09-19,314.0,Bento Cake,hadiah,2,Potensial
+CUST-0192,112,2,365000.0,182500.0,2026-08-16,152.0,Combo,lebaran,2,Potensial
+CUST-0193,5,7,1205000.0,172142.85714285713,2026-12-01,124.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0194,820,1,415000.0,415000.0,2024-09-07,,Custom Cake,lainnya,0,Baru/sekali beli
+CUST-0195,163,6,490000.0,81666.66666666667,2026-06-26,90.0,Bento Cake,ulang tahun,1,Potensial
+CUST-0196,25,4,410000.0,102500.0,2026-11-11,283.0,Bento Cake,ulang tahun,2,Loyal
+CUST-0197,192,1,180000.0,180000.0,2026-05-28,,Cupcake,lainnya,0,Baru/sekali beli
+CUST-0198,903,1,80000.0,80000.0,2024-06-16,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0199,490,2,470000.0,235000.0,2025-08-03,150.0,Bento Cake,hadiah,1,At-risk
+CUST-0200,359,2,180000.0,90000.0,2025-12-12,242.0,Bento Cake,anniversary,0,At-risk
+CUST-0201,1019,1,70000.0,70000.0,2024-02-21,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0202,649,1,65000.0,65000.0,2025-02-25,,Bento Cake,anniversary,0,Baru/sekali beli
+CUST-0203,661,1,60000.0,60000.0,2025-02-13,,Bento Cake,anniversary,0,Baru/sekali beli
+CUST-0204,63,10,2145000.0,214500.0,2026-10-04,85.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0205,271,9,1555000.0,172777.77777777778,2026-03-10,86.0,Bento Cake,ulang tahun,3,At-risk
+CUST-0206,676,1,175000.0,175000.0,2025-01-29,,Double Bento Cake,valentine,0,Baru/sekali beli
+CUST-0207,95,7,670000.0,95714.28571428571,2026-09-02,140.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0208,626,1,480000.0,480000.0,2025-03-20,,Korean Cake,lebaran,0,Baru/sekali beli
+CUST-0209,39,11,1710000.0,155454.54545454544,2026-10-28,94.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0211,850,1,60000.0,60000.0,2024-08-08,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0212,483,1,90000.0,90000.0,2025-08-10,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0213,201,2,325000.0,162500.0,2026-05-19,263.0,Bento Cake,anniversary,2,At-risk
+CUST-0214,625,1,85000.0,85000.0,2025-03-21,,Bento Cake,engagement,0,Baru/sekali beli
+CUST-0215,275,1,70000.0,70000.0,2026-03-06,,Bento Cake,lebaran,0,Baru/sekali beli
+CUST-0216,971,1,250000.0,250000.0,2024-04-09,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0217,249,8,1090000.0,136250.0,2026-04-01,83.0,Bento Cake,ulang tahun,3,At-risk
+CUST-0218,17,11,3590000.0,326363.63636363635,2026-11-19,81.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0219,765,3,825000.0,275000.0,2024-11-01,92.0,Korean Cake,ulang tahun,1,At-risk
+CUST-0220,403,2,120000.0,60000.0,2025-10-29,402.0,Bento Cake,anniversary,0,At-risk
+CUST-0221,595,2,550000.0,275000.0,2025-04-20,194.0,Cupcake,ulang tahun,1,At-risk
+CUST-0222,61,3,830000.0,276666.6666666667,2026-10-06,160.5,Korean Cake,ulang tahun,2,Potensial
+CUST-0225,37,3,340000.0,113333.33333333333,2026-10-30,163.0,Cupcake,ulang tahun,2,Potensial
+CUST-0227,199,9,2210000.0,245555.55555555556,2026-05-21,95.5,Bento Cake,ulang tahun,3,At-risk
+CUST-0228,184,1,300000.0,300000.0,2026-06-05,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0229,518,1,85000.0,85000.0,2025-07-06,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0230,29,3,325000.0,108333.33333333333,2026-11-07,78.5,Bento Cake,ulang tahun,2,Potensial
+CUST-0231,9,11,2260000.0,205454.54545454544,2026-11-27,56.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0232,92,2,400000.0,200000.0,2026-09-05,121.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0234,1006,1,175000.0,175000.0,2024-03-05,,Cupcake,wisuda,0,Baru/sekali beli
+CUST-0236,946,1,90000.0,90000.0,2024-05-04,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0237,100,2,180000.0,90000.0,2026-08-28,123.0,Bento Cake,hadiah,2,Potensial
+CUST-0238,796,1,60000.0,60000.0,2024-10-01,,Bento Cake,hadiah,0,Baru/sekali beli
+CUST-0239,80,9,2065000.0,229444.44444444444,2026-09-17,95.5,Korean Cake,ulang tahun,3,Loyal
+CUST-0240,27,6,1480000.0,246666.66666666666,2026-11-09,116.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0241,666,1,85000.0,85000.0,2025-02-08,,Bento Cake,valentine,0,Baru/sekali beli
+CUST-0242,983,1,215000.0,215000.0,2024-03-28,,Cheesecake,lebaran,0,Baru/sekali beli
+CUST-0243,154,2,885000.0,442500.0,2026-07-05,182.0,2 Tier Cake,ulang tahun,2,Potensial
+CUST-0244,309,1,90000.0,90000.0,2026-01-31,,Bento Cake,valentine,0,Baru/sekali beli
+CUST-0245,402,1,280000.0,280000.0,2025-10-30,,Custom Cake,ulang tahun,0,Baru/sekali beli
+CUST-0246,515,1,65000.0,65000.0,2025-07-09,,Bento Cake,anniversary,0,Baru/sekali beli
+CUST-0247,708,1,80000.0,80000.0,2024-12-28,,Jar Cake,tahun baru,0,Baru/sekali beli
+CUST-0248,436,2,185000.0,92500.0,2025-09-26,146.0,Bento Cake,engagement,0,At-risk
+CUST-0249,306,3,465000.0,155000.0,2026-02-03,148.0,Bento Cake,hadiah,1,At-risk
+CUST-0250,670,3,880000.0,293333.3333333333,2025-02-04,126.0,Custom Cake,lainnya,1,At-risk
+CUST-0251,975,1,95000.0,95000.0,2024-04-05,,Bento Cake,lebaran,0,Baru/sekali beli
+CUST-0252,843,1,170000.0,170000.0,2024-08-15,,Combo,ulang tahun,0,Baru/sekali beli
+CUST-0253,478,2,405000.0,202500.0,2025-08-15,184.0,Jar Cake,lainnya,1,At-risk
+CUST-0254,762,2,515000.0,257500.0,2024-11-04,164.0,Cupcake,anniversary,1,At-risk
+CUST-0255,820,2,595000.0,297500.0,2024-09-07,154.0,Cheesecake,ulang tahun,1,At-risk
+CUST-0256,299,1,200000.0,200000.0,2026-02-10,,Boucake,valentine,0,Baru/sekali beli
+CUST-0257,730,1,70000.0,70000.0,2024-12-06,,Bento Cake,hari ibu,0,Baru/sekali beli
+CUST-0258,41,6,1495000.0,249166.66666666666,2026-10-26,88.0,2 Tier Cake,ulang tahun,3,Loyal
+CUST-0259,89,7,785000.0,112142.85714285714,2026-09-08,81.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0260,409,1,80000.0,80000.0,2025-10-23,,Jar Cake,ulang tahun,0,Baru/sekali beli
+CUST-0261,35,6,970000.0,161666.66666666666,2026-11-01,77.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0262,804,1,95000.0,95000.0,2024-09-23,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0263,135,2,145000.0,72500.0,2026-07-24,172.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0264,53,7,1380000.0,197142.85714285713,2026-10-14,120.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0266,400,8,1105000.0,138125.0,2025-11-01,43.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0267,430,3,735000.0,245000.0,2025-10-02,270.5,Korean Cake,anniversary,1,At-risk
+CUST-0268,45,8,1960000.0,245000.0,2026-10-22,43.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0269,670,8,1720000.0,215000.0,2025-02-04,53.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0270,89,4,530000.0,132500.0,2026-09-08,97.0,Bento Cake,ulang tahun,2,Loyal
+CUST-0271,574,6,1660000.0,276666.6666666667,2025-05-11,54.0,Korean Cake,hadiah,1,At-risk
+CUST-0272,311,4,915000.0,228750.0,2026-01-29,206.0,Bento Cake,hadiah,1,At-risk
+CUST-0273,29,7,1210000.0,172857.14285714287,2026-11-07,83.0,Boucake,ulang tahun,3,Loyal
+CUST-0274,223,1,85000.0,85000.0,2026-04-27,,Bento Cake,wisuda,0,Baru/sekali beli
+CUST-0275,703,1,70000.0,70000.0,2025-01-02,,Bento Cake,hadiah,0,Baru/sekali beli
+CUST-0276,824,2,165000.0,82500.0,2024-09-03,138.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0277,230,3,540000.0,180000.0,2026-04-20,315.5,Bento Cake,ulang tahun,1,At-risk
+CUST-0278,264,1,270000.0,270000.0,2026-03-17,,Cheesecake,lebaran,0,Baru/sekali beli
+CUST-0279,416,1,410000.0,410000.0,2025-10-16,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0280,980,1,425000.0,425000.0,2024-03-31,,Korean Cake,lebaran,0,Baru/sekali beli
+CUST-0281,279,9,1805000.0,200555.55555555556,2026-03-02,53.5,Korean Cake,ulang tahun,3,At-risk
+CUST-0282,483,3,930000.0,310000.0,2025-08-10,174.5,Korean Cake,ulang tahun,1,At-risk
+CUST-0283,220,4,315000.0,78750.0,2026-04-30,219.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0284,109,2,350000.0,175000.0,2026-08-19,200.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0285,515,1,250000.0,250000.0,2025-07-09,,Korean Cake,ulang tahun,0,Baru/sekali beli
+CUST-0286,621,2,490000.0,245000.0,2025-03-25,288.0,Cupcake,lebaran,1,At-risk
+CUST-0287,26,4,910000.0,227500.0,2026-11-10,108.0,Korean Cake,ulang tahun,3,Loyal
+CUST-0288,193,3,615000.0,205000.0,2026-05-27,252.5,Bento Cake,anniversary,1,At-risk
+CUST-0289,1015,1,90000.0,90000.0,2024-02-25,,Bento Cake,hadiah,0,Baru/sekali beli
+CUST-0290,38,9,2430000.0,270000.0,2026-10-29,76.5,Korean Cake,ulang tahun,3,Loyal
+CUST-0291,904,1,160000.0,160000.0,2024-06-15,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0292,479,7,1170000.0,167142.85714285713,2025-08-14,62.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0294,52,5,1100000.0,220000.0,2026-10-15,77.5,Bento Cake,ulang tahun,3,Loyal
+CUST-0295,950,1,100000.0,100000.0,2024-04-30,,Boucake,wisuda,0,Baru/sekali beli
+CUST-0298,275,1,320000.0,320000.0,2026-03-06,,Korean Cake,lebaran,0,Baru/sekali beli
+CUST-0299,398,1,80000.0,80000.0,2025-11-03,,Bento Cake,lainnya,0,Baru/sekali beli
+CUST-0300,765,1,150000.0,150000.0,2024-11-01,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0301,589,1,80000.0,80000.0,2025-04-26,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0302,63,10,1830000.0,183000.0,2026-10-04,48.0,Bento Cake,ulang tahun,3,Loyal
+CUST-0303,423,1,65000.0,65000.0,2025-10-09,,Bento Cake,anniversary,0,Baru/sekali beli
+CUST-0304,847,1,290000.0,290000.0,2024-08-11,,Cheesecake,wisuda,0,Baru/sekali beli
+CUST-0305,771,1,85000.0,85000.0,2024-10-26,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0306,664,1,75000.0,75000.0,2025-02-10,,Bento Cake,ulang tahun,0,Baru/sekali beli
+CUST-0307,212,3,340000.0,113333.33333333333,2026-05-08,296.0,Cupcake,ulang tahun,1,At-risk
+CUST-0308,925,1,160000.0,160000.0,2024-05-25,,Cupcake,ulang tahun,0,Baru/sekali beli
+CUST-0309,274,4,400000.0,100000.0,2026-03-07,227.0,Bento Cake,ulang tahun,1,At-risk
+CUST-0310,70,2,165000.0,82500.0,2026-09-27,154.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0311,657,3,640000.0,213333.33333333334,2025-02-17,173.5,Korean Cake,anniversary,1,At-risk
+CUST-0312,27,2,340000.0,170000.0,2026-11-09,244.0,Bento Cake,lebaran,2,Potensial
+CUST-0313,594,2,170000.0,85000.0,2025-04-21,474.0,Bento Cake,ulang tahun,0,At-risk
+CUST-0314,249,2,165000.0,82500.0,2026-04-01,114.0,Bento Cake,anniversary,0,At-risk
+CUST-0315,358,3,825000.0,275000.0,2025-12-13,208.5,Korean Cake,lainnya,1,At-risk
+CUST-0316,39,3,455000.0,151666.66666666666,2026-10-28,283.0,Bento Cake,ulang tahun,2,Potensial
+CUST-0317,333,3,335000.0,111666.66666666667,2026-01-07,242.0,Bento Cake,hadiah,1,At-risk
+CUST-0318,621,1,485000.0,485000.0,2025-03-25,,Korean Cake,lebaran,0,Baru/sekali beli
+CUST-0319,262,3,610000.0,203333.33333333334,2026-03-19,201.0,Bento Cake,hadiah,1,At-risk

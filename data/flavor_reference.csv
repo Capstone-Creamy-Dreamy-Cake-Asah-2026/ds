@@ -1,0 +1,12 @@
+jenis,rasa,komposisi,tambahan_harga,catatan
+base,Vanilla,Base sponge vanilla,0,ASUMSI: tanpa biaya tambahan
+base,Chocolate,Base sponge chocolate,15000,Tertulis 15k di pricelist
+flavour,Cookies n Cream,Vanilla cake + Oreo crumb & cream,0,Harga tidak tertulis di pricelist - KONFIRMASI UMKM
+flavour,Vanilla Chocolate,Vanilla cake + chocolate cream,0,Harga tidak tertulis di pricelist - KONFIRMASI UMKM
+flavour,Blueberry Cream,Vanilla cake + blueberry jam cream,0,Harga tidak tertulis di pricelist - KONFIRMASI UMKM
+flavour,Vanilla Cheese,Vanilla cake + vanilla cream cheese,20000,
+flavour,Blueberry Cheese,Vanilla cake + blueberry cream cheese,20000,
+flavour,Double Chocolate,Chocolate cake + chocolate cream,15000,
+flavour,Peachy Shortcake,Vanilla cake + potongan peach,25000,
+flavour,Strawberry Shortcake,Vanilla cake + potongan strawberry,25000,
+flavour,Mandarine Orange Cake,Vanilla cake + potongan mandarine orange,25000,

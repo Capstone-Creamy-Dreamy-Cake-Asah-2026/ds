@@ -1,0 +1,31 @@
+produk,varian,ukuran,harga_dasar,catatan
+Bento Cake,Simple warna soft,10cm,60000,
+Bento Cake,Simple warna gelap,10cm,65000,
+Bento Cake,Gambar warna soft,10cm,65000,
+Bento Cake,Gambar warna gelap,10cm,70000,
+Double Bento Cake,Double Cake,10cm,150000,Belum termasuk topper
+Korean Cake,Midi,15cm,160000,Tinggi 8cm; start price
+Korean Cake,Large,15cm,250000,Tinggi 12-15cm; start price
+Korean Cake,Whole,18cm,250000,Tinggi 8cm; start price
+Korean Cake,Large,18cm,350000,Tinggi 12-15cm; start price
+Korean Cake,Whole,20cm,300000,Tinggi 8cm; start price
+Korean Cake,Large,20cm,410000,Tinggi 12-15cm; start price
+Boucake,Bunga 1 warna,10cm,100000,
+Boucake,Bunga max 3 warna,15cm,200000,
+Cupcake,Isi 6,box,110000,start price
+Cupcake,Isi 9,box,160000,start price
+Cupcake,Buket 7 pcs,box,150000,start price
+Combo,Bento + 2 Cupcake,box,100000,start price
+Combo,Bento + 5 Cupcake,box,170000,start price
+Combo,Boucake + 2 Cupcake,box,140000,start price
+2 Tier Cake,Mini,10+7cm,80000,Belum termasuk custom/topper/gambar/fondant
+2 Tier Cake,Regular,15+10cm,300000,Belum termasuk custom/topper/gambar/fondant
+2 Tier Cake,Regular,18+12cm,500000,Belum termasuk custom/topper/gambar/fondant
+2 Tier Cake,Regular,20+14cm,600000,Belum termasuk custom/topper/gambar/fondant
+Custom Cake,Base,15cm,280000,Harga final sesuai desain
+Custom Cake,Base,18cm,400000,Harga final sesuai desain
+Jar Cake,Custom warna/gambar,15cm,80000,start price
+Dimsum Mentai,Isi 8,8 pcs,35000,
+Dimsum Mentai,Isi 20,20 pcs,100000,
+Cheesecake,Simple wording,15cm,200000,start price
+Cheesecake,Buket dan buah,15cm,270000,start price

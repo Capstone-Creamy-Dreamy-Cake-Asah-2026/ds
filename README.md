@@ -3,6 +3,7 @@
 ## Daftar Isi
 
 - [Deskripsi Repositori](#deskripsi-repositori)
+- [Pertanyaan Bisnis](#pertanyaan-bisnis)
 - [Features](#features)
 - [Dataset](#dataset)
 - [Tech Stack](#tech-stack)
@@ -14,6 +15,16 @@
 ## Deskripsi Repositori
 
 Repositori ini (`Capstone-Creamy-Dreamy-Cake-Asah-2026/ds`) merupakan dashboard analitik dan kalkulator estimasi harga interaktif (**Creamy Dreamy • Laporan Pelanggan & Harga**) yang dibangun untuk pemilik dan admin UMKM Creamy Dreamy Cake. Aplikasi ini terhubung langsung ke Supabase REST API (`orders`, `order_items`, `products`, `product_variants`, `customization_options`) dengan *in-memory caching* selama 5 menit (`TTL = 300`) serta tombol muat ulang manual untuk menyajikan tren pemasukan, segmentasi pelanggan berbasis RFM (*Recency, Frequency, Monetary*), rekomendasi pesan *follow-up* WhatsApp, dan perhitungan perkiraan harga kue secara dinamis. Dashboard ini dirancang agar dapat dijalankan secara lokal maupun di-deploy ke Vercel sebagai aplikasi WSGI melalui `api/index.py` dan `vercel.json`.
+
+> **Live Dashboard:** [https://creamydreamy-analytics.vercel.app/](https://creamydreamy-analytics.vercel.app/)
+
+### Pertanyaan Bisnis
+
+1. **Komposisi & Konsistensi Harga Katalog:** Produk, varian, ukuran, dan rasa mana yang mendominasi referensi pricelist, serta bagian mana yang masih berupa *start price* atau perlu konfirmasi ulang ke pemilik UMKM?
+2. **Pola Pesanan & Musiman:** Bagaimana distribusi transaksi sepanjang 2024–2026 berdasarkan kategori menu, metode ambil, penggunaan *chatbot*, serta lonjakan menjelang hari raya (Lebaran, Natal, Tahun Baru, Valentine, Hari Ibu)?
+3. **Selisih Estimasi vs Harga Final:** Seberapa besar perbedaan `harga_estimasi_chatbot` (belum termasuk *topper*) dengan `harga_final` (termasuk asumsi *topper* Rp15.000–Rp75.000 untuk produk tertentu)?
+4. **Segmentasi Pelanggan (RFM + K-Means):** Bagaimana pengelompokan pelanggan aktif (`K = 4`) dan pemetaan ke segmen bisnis (*Loyal*, *Potensial*, *At-risk*, *Baru/sekali beli*)?
+5. **Prioritas Retensi & Scheduler:** Siapa saja pelanggan yang memenuhi syarat `opt_in_reminder = True` untuk dipicu `ulang_tahun`, `momen_tahun_lalu`, `siklus_beli`, `promo_musiman`, atau `winback` tanpa melanggar *edge cases*?
 
 ## Features
 
@@ -41,32 +52,57 @@ Repositori ini (`Capstone-Creamy-Dreamy-Cake-Asah-2026/ds`) merupakan dashboard 
 
 ## Dataset
 
-<!-- TODO: Isi dokumentasi dataset di sini -->
+Aplikasi membaca data utama secara *live* dari tabel Supabase REST API (`orders`, `order_items`, `products`, `product_variants`, `customization_options`). Untuk kebutuhan eksperimen offline, validasi pipeline, dan *notebook* capstone, artefak CSV berikut tersedia di folder `data/` (seluruh data simulasi tanpa PII):
+
+- `data/price_reference.csv` — 30 baris referensi harga produk/varian/ukuran (`produk`, `varian`, `ukuran`, `harga_dasar`, `catatan`), memuat penanda *start price* dan item/rasa yang perlu konfirmasi UMKM (mis. *Cookies n Cream*, *Vanilla Chocolate*, *Blueberry Cream*, anomali *Cupcake isi 9* vs *isi 6*, dan *2 Tier Mini*).
+- `data/flavor_reference.csv` — 11 baris referensi *base sponge* & *flavour* (`jenis`, `rasa`, `komposisi`, `tambahan_harga`, `catatan`).
+- `data/orders_dummy.csv` — 868 baris × 25 kolom data transaksi simulasi (`2024-01-01` s.d. `2026-12-05`, `SEED = 42`), lengkap dengan alur status, acara/musiman, estimasi *chatbot*, *topper*, dan harga final.
+- `data/customers_dummy.csv` — 297 baris × 4 kolom data pelanggan anonim (`CUST-XXXX`).
+- `data/rfm_segments.csv` — hasil segmentasi RFM + K-Means (`K = 4`) yang memetakan pelanggan ke kelompok bisnis (*Loyal*, *Potensial*, *At-risk*, *Baru/sekali beli*).
+- `data/retention_triggers.csv` — daftar pemicu retensi (baseline 241 pemicu) untuk kebutuhan *scheduler* atau sinkronisasi database.
 
 ## Tech Stack
 
-<!-- TODO: Isi daftar tech stack di sini -->
+- **Bahasa & Framework Dashboard:** Python, Dash / Plotly, WSGI (`dash_app.server`)
+- **Data Science & Manipulasi Data:** pandas, NumPy, scikit-learn (K-Means)
+- **Konektivitas & Penyimpanan:** Supabase REST API (`orders`, `order_items`, `products`, `product_variants`, `customization_options`), *in-memory cache* (`TTL = 300`), artefak CSV di `data/`
+- **Ekstraksi Katalog PDF (Notebook):** `poppler-utils` (`pdftoppm`)
+- **Deployment:** Vercel Serverless (`api/index.py`, `vercel.json`)
 
 ## Hasil Pengujian
 
-<!-- TODO: Isi hasil pengujian di sini -->
+- **Konektivitas & Caching:** Verifikasi paginasi otomatis Supabase REST API, *in-memory cache* 300 detik (`TTL = 300`), serta pemicu muat ulang manual via **Refresh Data Live**.
+- **Konsistensi Data & Skema:** Validasi `assert` harga positif, pengecekan duplikasi kunci produk/varian/ukuran, dan penyaringan transaksi valid (`selesai` & `lunas`, 812 transaksi dari 868 pesanan simulasi).
+- **Segmentasi & Pemicu Retensi:** Pengelompokan K-Means (`K = 4`) dan pengujian *edge cases* (riwayat kosong, *opt-out* tidak pernah dipicu, tanggal lahir kabisat `1992-02-29`, dan pelanggan `frequency == 1` tidak memicu `siklus_beli`).
+- **Catatan Audit:** Ringkasan awal `null`/duplikat dan perbandingan eksplisit `harga_estimasi_chatbot` vs `harga_final` perlu dilengkapi bila diminta asesor.
 
 ## Prasyarat
 
-<!-- TODO: Isi daftar prasyarat di sini -->
+- Python 3.10+ dan `pip`
+- Dependensi pada `requirements.txt`
+- Kredensial & endpoint Supabase (URL dan API key) di environment / `.env` (jangan di-commit ke Git)
+- `poppler-utils` (`pdftoppm`) opsional, hanya jika merender ulang katalog PDF ke PNG
+- Akun / CLI Vercel (opsional, untuk deployment `api/index.py`)
 
 ## Project Structure
 
 ```text
-ds/
+creamydreamy-dashboard/
 ├── api/
-│   └── index.py        # Aplikasi utama dashboard (loader Supabase, RFM, visualisasi, kalkulator harga & WSGI entrypoint)
-├── .gitignore          # Daftar file yang diabaikan Git (.env, __pycache__, *.pyc)
-├── README.md           # Dokumentasi repositori
-├── requirements.txt    # Daftar dependensi Python
-└── vercel.json         # Konfigurasi build & routing deployment Vercel
-```
-
-## Getting Started (Installation & Running)
-
-<!-- TODO: Isi panduan instalasi dan cara menjalankan di sini -->
+│   └── index.py                     # Dashboard Dash/Plotly, loader Supabase, RFM, kalkulator harga & WSGI app
+├── data/
+│   ├── customers_dummy.csv          # Pelanggan simulasi anonim (297 baris)
+│   ├── flavor_reference.csv         # Referensi base sponge & flavour (11 baris)
+│   ├── orders_dummy.csv           # Transaksi simulasi 2024–2026 (868 baris)
+│   ├── price_reference.csv          # Referensi harga katalog (30 baris)
+│   ├── retention_triggers.csv       # Pemicu retensi hasil pipeline (baseline 241 pemicu)
+│   └── rfm_segments.csv             # Hasil segmentasi RFM + K-Means (K = 4)
+├── notebooks/
+│   ├── dummy topper range.ipynb     # Generator data dummy + asumsi rentang harga topper
+│   ├── extract pricelist to csv.ipynb
+│   └── retention topper range.ipynb # Cleaning, RFM/K-Means, edge cases & export triggers
+├── .env                             # Kredensial/variabel lokal (diabaikan Git)
+├── .gitignore                       # Daftar file yang diabaikan Git
+├── README.md                        # Dokumentasi repositori
+├── requirements.txt                 # Daftar dependensi Python
+└── vercel.json                      # Konfigurasi build & routing deployment Vercel
