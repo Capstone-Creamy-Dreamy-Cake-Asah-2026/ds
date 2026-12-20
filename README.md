@@ -150,14 +150,3 @@ creamydreamy-dashboard/
 ├── requirements.txt
 └── vercel.json
 ```
-
-## Kamus Data
-
-| File CSV | Kolom Utama | Tipe / Keterangan |
-| :--- | :--- | :--- |
-| `price_reference.csv` | `produk`, `varian`, `ukuran`, `harga_dasar`, `catatan` | Referensi harga katalog (30 baris); `catatan` menandai *start price* dan item perlu konfirmasi UMKM |
-| `flavor_reference.csv` | `jenis`, `rasa`, `komposisi`, `tambahan_harga`, `catatan` | Referensi *base sponge* & *flavour* (11 baris) beserta biaya tambahan |
-| `customers_dummy.csv` | `customer_id`, `tanggal_lahir_dummy`, `opt_in_reminder` | Data pelanggan anonim (`CUST-XXXX`, 297 baris); `opt_in_reminder` menentukan izin kirim pengingat |
-| `orders_dummy.csv` | `order_id`, `customer_id`, `tanggal_pesan`, `tanggal_acara`, `kategori_acara`, `produk`, `varian`, `ukuran`, `base_sponge`, `cake_flavour`, `dekorasi`, `harga_estimasi_chatbot`, `harga_final`, `status_pembayaran`, `status_pesanan`, `metode_ambil`, `pakai_chatbot` | Riwayat transaksi simulasi (868 baris × 25 kolom, `2024-01-01` s.d. `2026-12-05`, `SEED = 42`) |
-| `rfm_segments.csv` | `customer_id`, `recency`, `frequency`, `monetary`, `avg_order`, `last_order`, `median_gap_days`, `fav_produk`, `fav_acara`, `cluster`, `segmen` | Output segmentasi RFM + K-Means (`K = 4`, 288 pelanggan aktif) |
-| `retention_triggers.csv` | `customer_id`, `segmen`, `jenis_trigger`, `tanggal_trigger`, `template_pesan` | Daftar pemicu retensi siap pakai untuk *scheduler* / dashboard (241 baris baseline) |
