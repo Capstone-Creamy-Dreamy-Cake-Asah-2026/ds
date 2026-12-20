@@ -3,11 +3,11 @@
 ## Daftar Isi
 
 - [Deskripsi Repositori](#deskripsi-repositori)
-- [Pertanyaan Bisnis](#pertanyaan-bisnis)
 - [Features](#features)
+- [Data Wrangling & Validasi](#data-wrangling--validasi)
 - [Dataset](#dataset)
 - [Tech Stack](#tech-stack)
-- [Hasil Pengujian](#hasil-pengujian)
+- [Hasil Pengujian & Audit Data](#hasil-pengujian--audit-data)
 - [Prasyarat](#prasyarat)
 - [Project Structure](#project-structure)
 - [Getting Started (Installation & Running)](#getting-started-installation--running)
@@ -50,6 +50,13 @@ Repositori ini (`Capstone-Creamy-Dreamy-Cake-Asah-2026/ds`) merupakan dashboard 
   - Mengusung palet warna khas Creamy Dreamy dengan layout responsif untuk desktop, tablet (`≤960px`), dan mobile (`≤540px`).
   - Mengekspos WSGI entrypoint (`app = dash_app.server`) untuk deployment serverless di Vercel melalui `vercel.json`.
 
+## Data Wrangling & Validasi
+
+1. **Ekstraksi & Standarisasi Katalog:** Mengonversi referensi pricelist menjadi `price_reference.csv` dan `flavor_reference.csv`, menandai *start price*, anomali ukuran/kemasan, serta item yang perlu konfirmasi ulang ke UMKM.
+2. **Pembersihan & Penyaringan Transaksi:** Menstandarisasi tipe tanggal, mengisi nilai kosong `base_sponge`/`cake_flavour`/`dekorasi` dengan `'tidak diketahui'`, serta menyaring transaksi valid (`selesai` & `lunas`, 812 dari 868 pesanan simulasi).
+3. **Pemeriksaan Integritas & Duplikasi:** Melakukan validasi `assert` harga positif, pengecekan duplikasi kunci/baris (`0` duplikat), audit *missingness* per kolom, dan anonimisasi pelanggan (`CUST-XXXX`).
+4. **Rekayasa Fitur RFM & Retensi:** Menghitung *Recency*, *Frequency*, *Monetary*, jarak antar-pembelian, serta preferensi produk/acara sebelum klasterisasi K-Means (`K = 4`) dan evaluasi *edge cases* pengingat.
+
 ## Dataset
 
 Aplikasi membaca data utama secara *live* dari tabel Supabase REST API (`orders`, `order_items`, `products`, `product_variants`, `customization_options`). Untuk kebutuhan eksperimen offline, validasi pipeline, dan *notebook* capstone, artefak CSV berikut tersedia di folder `data/` (seluruh data simulasi tanpa PII):
@@ -58,7 +65,7 @@ Aplikasi membaca data utama secara *live* dari tabel Supabase REST API (`orders`
 - `data/flavor_reference.csv` — 11 baris referensi *base sponge* & *flavour* (`jenis`, `rasa`, `komposisi`, `tambahan_harga`, `catatan`).
 - `data/orders_dummy.csv` — 868 baris × 25 kolom data transaksi simulasi (`2024-01-01` s.d. `2026-12-05`, `SEED = 42`), lengkap dengan alur status, acara/musiman, estimasi *chatbot*, *topper*, dan harga final.
 - `data/customers_dummy.csv` — 297 baris × 4 kolom data pelanggan anonim (`CUST-XXXX`).
-- `data/rfm_segments.csv` — hasil segmentasi RFM + K-Means (`K = 4`) yang memetakan pelanggan ke kelompok bisnis (*Loyal*, *Potensial*, *At-risk*, *Baru/sekali beli*).
+- `data/rfm_segments.csv` — hasil segmentasi RFM + K-Means (`K = 4`, 288 pelanggan aktif) yang memetakan pelanggan ke kelompok bisnis (*Loyal*, *Potensial*, *At-risk*, *Baru/sekali beli*).
 - `data/retention_triggers.csv` — daftar pemicu retensi (baseline 241 pemicu) untuk kebutuhan *scheduler* atau sinkronisasi database.
 
 ## Tech Stack
@@ -69,18 +76,27 @@ Aplikasi membaca data utama secara *live* dari tabel Supabase REST API (`orders`
 - **Ekstraksi Katalog PDF (Notebook):** `poppler-utils` (`pdftoppm`)
 - **Deployment:** Vercel Serverless (`api/index.py`, `vercel.json`)
 
-## Hasil Pengujian
+## Hasil Pengujian & Audit Data
 
 - **Konektivitas & Caching:** Verifikasi paginasi otomatis Supabase REST API, *in-memory cache* 300 detik (`TTL = 300`), serta pemicu muat ulang manual via **Refresh Data Live**.
-- **Konsistensi Data & Skema:** Validasi `assert` harga positif, pengecekan duplikasi kunci produk/varian/ukuran, dan penyaringan transaksi valid (`selesai` & `lunas`, 812 transaksi dari 868 pesanan simulasi).
-- **Segmentasi & Pemicu Retensi:** Pengelompokan K-Means (`K = 4`) dan pengujian *edge cases* (riwayat kosong, *opt-out* tidak pernah dipicu, tanggal lahir kabisat `1992-02-29`, dan pelanggan `frequency == 1` tidak memicu `siklus_beli`).
-- **Catatan Audit:** Ringkasan awal `null`/duplikat dan perbandingan eksplisit `harga_estimasi_chatbot` vs `harga_final` perlu dilengkapi bila diminta asesor.
+- **Konsistensi Data & Skema:** Validasi `assert` harga positif, pengecekan duplikasi (`order_id` = 0, baris penuh = 0, `customer_id` = 0), dan penyaringan transaksi valid (`selesai` & `lunas`, 812 transaksi dari 868 pesanan simulasi; 288 pelanggan aktif).
+- **Segmentasi & Pemicu Retensi:** Pengelompokan K-Means (`K = 4`, silhouette `0.428`, inertia `201`: `Baru/sekali beli` 128, `At-risk` 80, `Potensial` 40, `Loyal` 40), ekspor `241` trigger (`promo_musiman`: 189, `winback`: 29, `siklus_beli`: 11, `ulang_tahun`: 8, `momen_tahun_lalu`: 4), dan pengujian *edge cases* (riwayat kosong, *opt-out* tidak pernah dipicu, tanggal lahir kabisat `1992-02-29`, dan `frequency == 1` tidak memicu `siklus_beli`).
+
+### Audit Data & Selisih Estimasi vs Harga Final
+
+- **Missingness (`orders_dummy.csv`, 868 baris):** `harga_final` (2), `tanggal_konfirmasi_harga` (2), `tanggal_bayar` (56), `metode_bayar` (56); kolom lainnya 0 null.
+- **Missingness (`customers_dummy.csv`, 297 baris):** 0 null.
+- **Selisih `harga_final - harga_estimasi_chatbot` (866 baris terisi, 2 null pada `harga_final`):**
+  - Sama (`== 0`): **792** pesanan
+  - Lebih tinggi (`> 0`): **74** pesanan (asumsi *topper*/custom)
+  - Lebih rendah (`< 0`): **0** pesanan
+  - Statistik: rata-rata **Rp3.816,4**, std **Rp13.386,7**, median **Rp0**, min **Rp0**, maks **Rp75.000**.
 
 ## Prasyarat
 
 - Python 3.10+ dan `pip`
 - Dependensi pada `requirements.txt`
-- Kredensial & endpoint Supabase (URL dan API key) di environment / `.env` (jangan di-commit ke Git)
+- Kredensial & endpoint Supabase (URL dan API key) di environment / `.env` 
 - `poppler-utils` (`pdftoppm`) opsional, hanya jika merender ulang katalog PDF ke PNG
 - Akun / CLI Vercel (opsional, untuk deployment `api/index.py`)
 
@@ -100,9 +116,9 @@ creamydreamy-dashboard/
 ├── notebooks/
 │   ├── dummy topper range.ipynb     # Generator data dummy + asumsi rentang harga topper
 │   ├── extract pricelist to csv.ipynb
-│   └── retention topper range.ipynb # Cleaning, RFM/K-Means, edge cases & export triggers
+│   └── retention topper range.ipynb # Cleaning, RFM/K-Means, audit, edge cases & export triggers
 ├── .env                             # Kredensial/variabel lokal (diabaikan Git)
-├── .gitignore                       # Daftar file yang diabaikan Git
-├── README.md                        # Dokumentasi repositori
-├── requirements.txt                 # Daftar dependensi Python
-└── vercel.json                      # Konfigurasi build & routing deployment Vercel
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── vercel.json
