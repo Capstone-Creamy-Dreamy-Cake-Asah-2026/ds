@@ -6,11 +6,14 @@
 - [Features](#features)
 - [Data Wrangling & Validasi](#data-wrangling--validasi)
 - [Dataset](#dataset)
+- [Kamus Data](#kamus-data)
 - [Tech Stack](#tech-stack)
 - [Hasil Pengujian & Audit Data](#hasil-pengujian--audit-data)
+- [Temuan & Rekomendasi](#temuan--rekomendasi)
 - [Prasyarat](#prasyarat)
 - [Project Structure](#project-structure)
 - [Getting Started (Installation & Running)](#getting-started-installation--running)
+- [Kamus Data](#kamus-data)
 
 ## Deskripsi Repositori
 
@@ -92,6 +95,19 @@ Aplikasi membaca data utama secara *live* dari tabel Supabase REST API (`orders`
   - Lebih rendah (`< 0`): **0** pesanan
   - Statistik: rata-rata **Rp3.816,4**, std **Rp13.386,7**, median **Rp0**, min **Rp0**, maks **Rp75.000**.
 
+## Temuan & Rekomendasi
+
+### Temuan Utama (Data Simulasi `orders_dummy.csv`, `REF_DATE = 2026-12-06`)
+- **Selisih Estimasi Chatbot vs Harga Final:** Dari 866 baris yang terisi, **792** pesanan memiliki harga sama (`== 0`), **74** lebih tinggi (`> 0`, asumsi tambahan *topper*/custom dengan maks **Rp75.000** dan rata-rata **Rp3.816,4**), dan **0** lebih rendah.
+- **Kualitas Transaksi:** Dari **868** pesanan simulasi, **812** berstatus valid (`selesai` & `lunas`) dengan **288** pelanggan aktif (`0` duplikat `order_id`, baris penuh, maupun `customer_id`).
+- **Distribusi Segmen RFM (`K = 4`, silhouette `0,428`):** Mayoritas pelanggan masih berada di kelompok **Baru/sekali beli** (128 pelanggan) dan **At-risk** (80 pelanggan), dibandingkan **Potensial** (40 pelanggan) dan **Loyal** (40 pelanggan).
+- **Prioritas Pemicu Retensi:** Pipeline menghasilkan **241** pemicu aktif yang didominasi oleh `promo_musiman` (189), diikuti `winback` (29), `siklus_beli` (11), `ulang_tahun` (8), dan `momen_tahun_lalu` (4).
+
+### Rekomendasi Bisnis & Teknis
+1. **Konversi Pembeli Baru & Retensi *At-risk*:** Prioritaskan *follow-up* menggunakan template pesan WhatsApp siap salin pada tab *Daftar Pelanggan Perlu Disapa* untuk mengonversi segmen *Baru/sekali beli* dan mengaktifkan kembali segmen *At-risk* (batas `winback` maks 1× per 60 hari).
+2. **Transparansi Tambahan *Topper* di Chatbot:** Karena 74 pesanan tercatat lebih tinggi dari estimasi awal akibat *topper*/custom, kalkulator harga dan chatbot sebaiknya selalu menampilkan rentang biaya *topper* secara eksplisit sebelum konfirmasi admin.
+3. **Konfirmasi Ulang Katalog UMKM:** Item bertanda *start price* dan anomali pada `price_reference.csv` (seperti *Cupcake isi 9* vs *isi 6* serta *2 Tier Mini*) perlu diverifikasi ulang dengan pemilik UMKM sebelum dipakai penuh di produksi.
+
 ## Prasyarat
 
 - Python 3.10+ dan `pip`
@@ -122,3 +138,14 @@ creamydreamy-dashboard/
 ├── README.md
 ├── requirements.txt
 └── vercel.json
+
+## Kamus Data
+
+| File CSV | Kolom Utama | Tipe / Keterangan |
+| :--- | :--- | :--- |
+| `price_reference.csv` | `produk`, `varian`, `ukuran`, `harga_dasar`, `catatan` | Referensi harga katalog (30 baris); `catatan` menandai *start price* dan item perlu konfirmasi UMKM |
+| `flavor_reference.csv` | `jenis`, `rasa`, `komposisi`, `tambahan_harga`, `catatan` | Referensi *base sponge* & *flavour* (11 baris) beserta biaya tambahan |
+| `customers_dummy.csv` | `customer_id`, `tanggal_lahir_dummy`, `opt_in_reminder` | Data pelanggan anonim (`CUST-XXXX`, 297 baris); `opt_in_reminder` menentukan izin kirim pengingat |
+| `orders_dummy.csv` | `order_id`, `customer_id`, `tanggal_pesan`, `tanggal_acara`, `kategori_acara`, `produk`, `varian`, `ukuran`, `base_sponge`, `cake_flavour`, `dekorasi`, `harga_estimasi_chatbot`, `harga_final`, `status_pembayaran`, `status_pesanan`, `metode_ambil`, `pakai_chatbot` | Riwayat transaksi simulasi (868 baris × 25 kolom, `2024-01-01` s.d. `2026-12-05`, `SEED = 42`) |
+| `rfm_segments.csv` | `customer_id`, `recency`, `frequency`, `monetary`, `avg_order`, `last_order`, `median_gap_days`, `fav_produk`, `fav_acara`, `cluster`, `segmen` | Output segmentasi RFM + K-Means (`K = 4`, 288 pelanggan aktif) |
+| `retention_triggers.csv` | `customer_id`, `segmen`, `jenis_trigger`, `tanggal_trigger`, `template_pesan` | Daftar pemicu retensi siap pakai untuk *scheduler* / dashboard (241 baris baseline) |
